@@ -6,7 +6,7 @@
 
 ## 📖 User guide
 
-Full page (kit + tips + examples): **https://inematds.github.io/ia-do-zero/guia/en/**
+Full page (kit + tips + examples): **https://linnoff88-dev.github.io/
 
 ## What’s included
 
@@ -21,6 +21,6 @@ Each prompt has four fixed parts: when to use it · the copy-and-paste prompt (r
 
 ## Next step
 
-Course **Os Super-Agentes Chegaram** (6 lessons): https://inematds.github.io/agi-ready/
+Course **Os Super-Agentes Chegaram** (6 lessons): https://linnoff88-dev.github.io/
 
-INEMA.CLUB Kit · https://inema.club
+ARCKHÉ AI Kit · https://ARCKHÉ AI

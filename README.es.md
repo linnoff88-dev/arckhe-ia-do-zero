@@ -6,7 +6,7 @@
 
 ## 📖 Guía de uso
 
-Página completa (kit + consejos + ejemplos): **https://inematds.github.io/ia-do-zero/guia/es/**
+Página completa (kit + consejos + ejemplos): **https://linnoff88-dev.github.io/
 
 ## Qué incluye
 
@@ -21,6 +21,6 @@ Cada pedido tiene cuatro partes fijas: cuándo usarlo · el pedido listo para co
 
 ## Próximo paso
 
-Curso **Os Super-Agentes Chegaram** (6 lecciones): https://inematds.github.io/agi-ready/
+Curso **Os Super-Agentes Chegaram** (6 lecciones): https://linnoff88-dev.github.io/
 
-Kit INEMA.CLUB · https://inema.club
+Kit ARCKHÉ AI · https://ARCKHÉ AI

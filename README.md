@@ -1,4 +1,4 @@
-﻿# ðŸŒ± IA do Zero
+# ðŸŒ± IA do Zero
 
 <div align="center">
   <img src="capa/logo.svg" alt="Arckhé AI" height="48" />
@@ -12,7 +12,7 @@
 
 ## ðŸ“– Guia de uso
 
-PÃ¡gina completa (kit + dicas + exemplos): **https://inematds.github.io/ia-do-zero/guia/**
+PÃ¡gina completa (kit + dicas + exemplos): **https://linnoff88-dev.github.io/
 
 ## O que tem
 
@@ -27,9 +27,9 @@ Cada pedido tem quatro partes fixas: quando usar Â· o pedido colÃ¡vel (o que
 
 ## PrÃ³ximo passo
 
-Curso **Os Super-Agentes Chegaram** (6 aulas): https://inematds.github.io/agi-ready/
+Curso **Os Super-Agentes Chegaram** (6 aulas): https://linnoff88-dev.github.io/
 
-Kit INEMA.CLUB Â· https://inema.club
+Kit ARCKHÉ AI Â· https://ARCKHÉ AI
 
 ---
 
