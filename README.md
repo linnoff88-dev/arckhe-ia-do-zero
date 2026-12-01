@@ -1,4 +1,4 @@
-[![arckhe-ia-do-zero — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-ia-do-zero/)
+[![arckhe-ia-do-zero — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-ia-do-zero/guia/index.html)
 
 # 🌱 IA do Zero
 
