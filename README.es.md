@@ -6,7 +6,7 @@
 
 ## 📖 Guía de uso
 
-Página completa (kit + consejos + ejemplos): **https://linnoff88-dev.github.io/
+Página completa (kit + consejos + ejemplos): **https://linnoff88-dev.github.io/arckhe-ia-do-zero/
 
 ## Qué incluye
 
@@ -21,6 +21,6 @@ Cada pedido tiene cuatro partes fijas: cuándo usarlo · el pedido listo para co
 
 ## Próximo paso
 
-Curso **Os Super-Agentes Chegaram** (6 lecciones): https://linnoff88-dev.github.io/
+Curso **Os Super-Agentes Chegaram** (6 lecciones): https://linnoff88-dev.github.io/arckhe-ia-do-zero/
 
 Kit ARCKHÉ AI · https://ARCKHÉ AI

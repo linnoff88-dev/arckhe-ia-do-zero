@@ -1,39 +1,28 @@
-# ê°Å¸ÅÂ± IA do Zero
+[![arckhe-ia-do-zero — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-ia-do-zero/)
 
-<div align="center">
-  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="48" />
-  <p><strong>ARCKHÉ AI</strong></p>
-</div>
+# 🌱 IA do Zero
 
+**🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
-**ê°Å¸â¡Â§ê°Å¸â¡Â· [PortuguêÂªs](README.md) êÂ· ê°Å¸â¡Âºê°Å¸â¡Â¸ [English](README.en.md) êÂ· ê°Å¸â¡Âªê°Å¸â¡Â¸ [EspaêÂ±ol](README.es.md)**
+**Os primeiros 20 pedidos de quem nunca usou IA**, organizados por situação do dia a dia, com o que você deve ver na resposta e o erro comum de cada um. Mais 10 dicas práticas. Funciona em qualquer chat de IA, inclusive nas versões gratuitas.
 
-**Os primeiros 20 pedidos de quem nunca usou IA**, organizados por situaêÂ§êÂ£o do dia a dia, com o que vocêÂª deve ver na resposta e o erro comum de cada um. Mais 10 dicas prêÂ¡ticas. Funciona em qualquer chat de IA, inclusive nas versêÂµes gratuitas.
+## 📖 Guia de uso
 
-## ê°Å¸ââ Guia de uso
-
-PêÂ¡gina completa (kit + dicas + exemplos): **https://linnoff88-dev.github.io/
+Página completa (kit + dicas + exemplos): **https://linnoff88-dev.github.io/arckhe-ia-do-zero/guia/**
 
 ## O que tem
 
-- **A êÂ· Escrever**: e-mail difêÂ­cil, mensagem para cliente, comunicado, melhorar um rascunho.
-- **B êÂ· Entender**: resumir documento longo, explicar clêÂ¡usula, traduzir algo têÂ©cnico para o cliente.
-- **C êÂ· Organizar**: planilha do zero, semana a partir de uma lista bagunêÂ§ada, pauta de reuniêÂ£o com decisêÂ£o.
-- **D êÂ· Decidir**: comparar duas opêÂ§êÂµes, as perguntas antes de fechar, conferir um nêÂºmero antes de repassar.
-- **E êÂ· Atender e vender**: responder reclamaêÂ§êÂ£o, descrever um serviêÂ§o, post sobre uma novidade.
-- **F êÂ· Pedir melhor**: fazer a IA perguntar antes, aprender do zero em 15 minutos, trêÂªs versêÂµes, corrigir o tom.
+- **A · Escrever**: e-mail difícil, mensagem para cliente, comunicado, melhorar um rascunho.
+- **B · Entender**: resumir documento longo, explicar cláusula, traduzir algo técnico para o cliente.
+- **C · Organizar**: planilha do zero, semana a partir de uma lista bagunçada, pauta de reunião com decisão.
+- **D · Decidir**: comparar duas opções, as perguntas antes de fechar, conferir um número antes de repassar.
+- **E · Atender e vender**: responder reclamação, descrever um serviço, post sobre uma novidade.
+- **F · Pedir melhor**: fazer a IA perguntar antes, aprender do zero em 15 minutos, três versões, corrigir o tom.
 
-Cada pedido tem quatro partes fixas: quando usar êÂ· o pedido colêÂ¡vel (o que estêÂ¡ entre `< >` vocêÂª troca) êÂ· o que vocêÂª deve ver êÂ· o erro comum.
+Cada pedido tem quatro partes fixas: quando usar · o pedido colável (o que está entre `< >` você troca) · o que você deve ver · o erro comum.
 
-## PrêÂ³ximo passo
+## Próximo passo
 
-Curso **Os Super-Agentes Chegaram** (6 aulas): https://linnoff88-dev.github.io/
+Curso **Os Super-Agentes Chegaram** (6 aulas): https://linnoff88-dev.github.io/arckhe-ia-do-zero/agi-ready/
 
-Kit ARCKHê AI êÂ· https://ARCKHê AI
-
----
-
-<div align="center">
-  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="32" />
-  <p><strong>ARCKHÉ AI</strong></p>
-</div>
+Kit ARCKHÉ AI · https://linnoff88-dev.github.io/arckhe-ia-do-zero

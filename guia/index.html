@@ -2,25 +2,26 @@
 
 <html lang="pt-BR">
 <head>
+<link rel="icon" href="/capa/favicon.ico" type="image/x-icon">
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1" name="viewport"/>
 <title>IA do Zero — os primeiros 20 pedidos de quem nunca usou IA</title>
 <meta content="Kit para quem nunca usou IA: 20 pedidos prontos para colar em qualquer chat de IA, organizados por situaçêo do dia a dia, com o que você deve ver na resposta e o erro comum de cada um. Mais 10 dicas práticas." name="description"/>
 <meta content="IA do Zero — os primeiros 20 pedidos" property="og:title"/>
 <meta content="Cole, troque duas palavras, veja acontecer. 20 pedidos prontos e 10 dicas para quem nunca usou IA." property="og:description"/>
-<meta content="https://linnoff88-dev.github.io/ property="og:image"/>
+<meta content="https://linnoff88-dev.github.io/arckhe-ia-do-zero/ property="og:image"/>
 <link href="https://fonts.googleapis.com" rel="preconnect"/>
 <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;800&amp;family=Inter:wght@400;500;600&amp;family=JetBrains+Mono:wght@400;600&amp;display=swap" rel="stylesheet"/>
 <style>
   :root{
-    --bg:#0c0c10; --bg2:#14141b; --card:#16161e; --line:#272730;
-    --txt:#e9e9ee; --mut:#9a9aa6; --amb:#E2A23B; --amb2:#f0c070; --sky:#38bdf8; --pro:#cbd5e1;
+    --bg:#0a0a14; --bg2:#14141f; --card:#1a1a2e; --line:#26263a;
+    --txt:#e8e6e0; --mut:#9a97a8; --amb:#6C67BD; --amb2:#aa85b1; --sky:#697B93; --pro:#cbd5e1;
     color-scheme:dark;
   }
   body.light{
-    --bg:#f6f7f9; --bg2:#eceef2; --card:#ffffff; --line:#e1e3ea;
-    --txt:#1a1a22; --mut:#5b5b68; --amb:#b9791d; --amb2:#a16207; --sky:#0369a1; --pro:#b45309;
+    --bg:#0a0a14; --bg2:#14141f; --card:#ffffff; --line:#e1e3ea;
+    --txt:#1a1a22; --mut:#5b5b68; --amb:#6C67BD; --amb2:#6C67BD; --sky:#697B93; --pro:#b45309;
     color-scheme:light;
   }
   body.light .hero .glow{opacity:.5}
@@ -49,7 +50,7 @@
   nav .links a.sec{color:var(--mut)} nav .links a.sec:hover{color:var(--txt)}
   .tgl{background:var(--bg2);border:1px solid var(--line);color:var(--txt);width:38px;height:38px;border-radius:10px;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;font-size:1.05rem}
   .tgl:hover{border-color:var(--amb)}
-  .btn{display:inline-block;background:var(--amb);color:#1a1206;font-weight:600;padding:.6em 1.05em;border-radius:10px;font-family:Sora}
+  .btn{display:inline-block;background:var(--amb);color:#0a0a14;font-weight:600;padding:.6em 1.05em;border-radius:10px;font-family:Sora}
   .btn.ghost{background:transparent;color:var(--txt);border:1px solid var(--line)}
   @media(max-width:760px){nav .links a.sec{display:none}}
   .hero{position:relative;overflow:hidden;border-bottom:1px solid var(--line)}
@@ -78,7 +79,7 @@
   pre{background:#0a0a0e;border:1px solid var(--line);border-radius:12px;padding:16px 18px;overflow:auto;font-size:.86rem;line-height:1.6;color:#d6d6e0}
   pre .c{color:#6f6f7c} pre .k{color:var(--amb2)} pre .s{color:#9ece6a}
   .step{display:grid;grid-template-columns:46px 1fr;gap:16px;margin-bottom:26px}
-  .step .b{width:46px;height:46px;border-radius:12px;background:var(--amb);color:#1a1206;font-family:Sora;font-weight:800;font-size:1.25rem;display:flex;align-items:center;justify-content:center}
+  .step .b{width:46px;height:46px;border-radius:12px;background:var(--amb);color:#0a0a14;font-family:Sora;font-weight:800;font-size:1.25rem;display:flex;align-items:center;justify-content:center}
   .step h3{font-size:1.12rem;margin-bottom:.3em}
   .step p{color:var(--mut);margin:.2em 0 .7em}
   .ex{display:grid;grid-template-columns:1fr 1fr;gap:18px}
@@ -102,7 +103,7 @@
   .pw pre{white-space:pre-wrap;overflow-wrap:anywhere;padding-right:86px}
   .pw pre .t{color:var(--amb2)}
   .copy{position:absolute;top:10px;right:10px;background:var(--bg2);border:1px solid var(--line);color:var(--txt);border-radius:8px;padding:.35em .7em;font:600 .78rem Sora,sans-serif;cursor:pointer}
-  .copy:hover{border-color:var(--amb)} .copy.ok{background:var(--amb);color:#1a1206;border-color:var(--amb)}
+  .copy:hover{border-color:var(--amb)} .copy.ok{background:var(--amb);color:#0a0a14;border-color:var(--amb)}
   .ver{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:10px}
   @media(max-width:680px){.ver{grid-template-columns:1fr}}
   .ver div{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:10px 14px;font-size:.9rem;color:var(--mut)}
@@ -113,9 +114,9 @@
   html{overflow-x:clip}
   @media(max-width:600px){nav .wrap{gap:10px} nav .brand{white-space:nowrap} nav .links{gap:10px} nav .links .btn{display:none}}
 </style>
-<link href="https://linnoff88-dev.github.io/ hreflang="pt-BR" rel="alternate"/><link href="https://linnoff88-dev.github.io/ hreflang="en" rel="alternate"/><link href="https://linnoff88-dev.github.io/ hreflang="es" rel="alternate"/>  <meta name="viewport" content="width=device-width, initial-scale=1">
+<link href="https://linnoff88-dev.github.io/arckhe-ia-do-zero/ hreflang="pt-BR" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-ia-do-zero/ hreflang="en" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-ia-do-zero/ hreflang="es" rel="alternate"/>  <meta name="viewport" content="width=device-width, initial-scale=1">
 </head>
-<body><div class="ARCKHÉ-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="./" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#E2A23B">PT</a><a href="en/" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">EN</a><a href="es/" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">ES</a></div>
+<body><div class="ARCKHÉ-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="./" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#0a0a14;background:#6C67BD">PT</a><a href="en/" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e8e6e0">EN</a><a href="es/" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e8e6e0">ES</a></div>
 <nav><div class="wrap">
 <a class="brand" href="#top"><span class="emoji">🌱</span> IA do Zero</a>
 <span class="sep">|</span>
@@ -132,7 +133,7 @@
 <a class="sec" href="#exemplos">Exemplos</a>
 <a class="sec" href="#roadmap">Próximos passos</a>
 <button aria-label="Alternar tema" class="tgl" id="themeToggle" title="Alternar tema">🌙</button>
-<a class="btn" href="https://github.com/linnoff88-dev/ia-do-zero" rel="noopener" target="_blank">GitHub</a>
+<a class="btn" href="https://github.com/linnoff88-dev/arckhe-ia-do-zero" rel="noopener" target="_blank">GitHub</a>
 </div>
 </div></nav>
 <header class="hero" id="top">
@@ -368,13 +369,13 @@ Até 6 linhas, começando pelo problema do cliente e nêo pelo nome técnico. Se
 <p class="sub">Este kit é a porta de entrada. Quem quiser ir além tem caminho pronto no ARCKHÉ AI.</p>
 <div class="phase"><div class="tag">Agora</div><div class="d"><strong>Os 20 pedidos e as 10 dicas (esta página)</strong><span>Use por duas semanas. Guarde os cinco que mais rendem no seu trabalho, com o seu contexto já preenchido.</span></div></div>
 <div class="phase"><div class="tag">Depois</div><div class="d"><strong>Curso "IA do Zero" (4 aulas curtas)</strong><span>Para quem quer entender o porquê de cada pedido funcionar, com prática no próprio trabalho e sem nenhuma parte técnica. Em preparaçêo no ARCKHÉ AI.</span></div></div>
-<div class="phase"><div class="tag">Quando quiser</div><div class="d"><strong>Os Super-Agentes Chegaram (6 aulas)</strong><span>O passo seguinte: quando a IA deixa de esperar ordens e passa a assumir responsabilidades. Como decidir o que delegar e com que limites. <a href="https://linnoff88-dev.github.io/ rel="noopener" target="_blank">Abrir o curso</a>.</span></div></div>
+<div class="phase"><div class="tag">Quando quiser</div><div class="d"><strong>Os Super-Agentes Chegaram (6 aulas)</strong><span>O passo seguinte: quando a IA deixa de esperar ordens e passa a assumir responsabilidades. Como decidir o que delegar e com que limites. <a href="https://linnoff88-dev.github.io/arckhe-ia-do-zero/ rel="noopener" target="_blank">Abrir o curso</a>.</span></div></div>
 </div></section>
 <footer>
 <div class="wrap">
 <div class="pill">20 pedidos</div><div class="pill">10 dicas</div><div class="pill">qualquer chat de IA</div><div class="pill">sem instalar nada</div>
 <p style="margin-top:18px">IA do Zero · um kit ARCKHÉ para quem está começando ·
-      <a href="https://github.com/linnoff88-dev/ia-do-zero">linnoff88-dev/ia-do-zero</a> ·
+      <a href="https://github.com/linnoff88-dev/arckhe-ia-do-zero">linnoff88-dev/ia-do-zero</a> ·
       <a href="https://ARCKHÉ AI">ARCKHÉ AI</a></p>
 </div>
 </footer>
