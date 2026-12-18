@@ -25,4 +25,4 @@ Cada pedido tem quatro partes fixas: quando usar · o pedido colável (o que est
 
 Curso **Os Super-Agentes Chegaram** (6 aulas): https://linnoff88-dev.github.io/arckhe-ia-do-zero/agi-ready/
 
-Kit ARCKHÉ AI · https://linnoff88-dev.github.io/arckhe-ia-do-zero/
+Kit ARCKHÉ AI · https://linnoff88-dev.github.io/arckhe-ia-do-zero/guia/
